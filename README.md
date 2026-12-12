@@ -1,3 +1,18 @@
-# FORGE-NEXUS-RALLY
+# CircuitDrift-26
 
-A high-performance cyberpunk "Scrollytelling" website built for a Line Follower Bot competition. Features HTML5 Canvas scroll animations, Framer Motion, and pure responsive CSS layout.
+Event website for a line follower bot competition, built for ForgeNexus. It is a scroll-driven page with canvas animations and responsive layout.
+
+## Stack
+
+React, Vite, Framer Motion, GSAP, Lenis.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Status
+
+Built for the event. Kept here as a record of the site.
